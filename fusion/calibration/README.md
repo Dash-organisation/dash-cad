@@ -23,7 +23,8 @@ links to the parts, so open the `.step`.
 - Laser-cut it in **6 mm MDF**. The CAD model is 12 mm thick, but only its outline and holes matter for the cut.
 - The plate has one hole pattern per motor: six holes of 4.8 mm and six holes of 3.8 mm. The second pattern is turned
   by 12.19° relative to the first, and this angle sets the pose.
-- Put three pins per motor, in every second 4.8 mm hole. The pin diameter and length are not documented.
+- Put three pins of **5 mm diameter** per motor, in every second 4.8 mm hole. The holes are drawn 0.2 mm smaller than the
+  pins. The pin length is not documented.
 - The arrow points up when the plate is on the robot.
 
 For a new standing pose, redraw the holes and cut a new plate ([`TIPS.md`](../../TIPS.md) §6).
