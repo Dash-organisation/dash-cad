@@ -35,7 +35,7 @@ a slicer for printing.
 | `xshape/` | `EXPORT2` | **current design**: the parts of the xshape export, one file each, and its assemblies |
 | `v2-export/` | `EXPORT1` | parts and assemblies of the v2 export (old achilles) |
 | `v2-full/` | `V2` | design parts of the v2 robot (body, hips, cams, thigh, tibias, foot, achilles, pushrods, adapters, screws, electronics), its sub-assemblies and `Full_V2_assembly` |
-| `calibration/` | `Calibration` | calibration jigs (`DASH_01_calib_abduc`, `calibrateur_robot`) |
+| `calibration/` | `Calibration` | alignment shims (`DASH_01_calib_abduc`, `calibrateur_robot`) and the [guide to the calibration jig](calibration/README.md), whose plate is `v2-full/Xshape_calibration_v5` |
 | `archive/v2-backup-2026-11-03/` | `V2_backup_03112026` | backup of `V2` from 2026-11-03 |
 | `archive/dshape-foot/` | `Fast_optimisation` | D-shaped foot trial (`Foot_V1`, leg assemblies) |
 | `archive/early-generation/` | root, `Full_robot_parts`, `Leg_components` | earlier generation (`000_Assy_Full`, `Leg_assembly`, `SpiderBot_to_export`), vendor parts (Raspberry Pi 3B+) |
