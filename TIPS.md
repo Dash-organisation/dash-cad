@@ -117,7 +117,8 @@ Export details:
 - **The robot does not exactly match the CAD.** Several parts are not screwed as drawn: the design
   evolved and some fixes were made on the spot. It holds for testing, but it is not very robust for a
   long final test. Check the screws and fixations before a big run.
-- **Calibration plate.** The calibration plate (`fusion/calibration/`) is laser-cut MDF with pins. The
+- **Calibration plate.** The calibration plate (`fusion/v2-full/Xshape_calibration_v5`, see
+  [`fusion/calibration/`](fusion/calibration/)) is laser-cut 6 mm MDF with pins. The
   current plate works for the xshape. For a new pose or design, redraw the holes and laser-cut a new
   MDF plate, then put the pins back: quick and cheap.
 
