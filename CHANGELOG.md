@@ -40,4 +40,4 @@ Newest first. Fusion version = version number of the Fusion document the export 
 - Earlier DASH-01 generation, in SolidWorks and Inventor (Morand and Aebi master theses): four-bar knee,
   CFRP tube legs, no articulated foot.
   Its MuJoCo model (`dash-01CAD/dash01.xml`, `NCS` meshes) stays in `dash-sim2real` for the old
-  experiments. CAD in the `legacy-cad` release: see [`archive/legacy-cad/`](archive/legacy-cad/).
+  experiments. Their CAD is not published.

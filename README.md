@@ -17,7 +17,7 @@ reports and videos in [`dash-reports`](https://github.com/Dash-organisation/dash
 | [`models/`](models/) | MuJoCo models exported from Fusion, one folder per design × pose. Name table in [`models/README.md`](models/README.md). |
 | [`pipeline/`](pipeline/) | Fusion → MJCF scripts, in order, with the full procedure in [`pipeline/README.md`](pipeline/README.md). |
 | [`properties/`](properties/) | Fusion mass properties (PDF + extracted JSON) and the body ↔ part mappings. |
-| [`archive/legacy-cad/`](archive/legacy-cad/) | Pointer to the **old** CAD of the previous teams (SolidWorks, Inventor). Not the current robot. |
+| [`print/`](print/) | Printed parts to keep as spares (pushrod joint, achilles tube ends, thigh screw adapter), with their print settings. |
 | [`TIPS.md`](TIPS.md) | Tips & tricks for the next designer. |
 | [`CHANGELOG.md`](CHANGELOG.md) | Design history: what changed between versions and why. |
 
@@ -34,6 +34,9 @@ reports and videos in [`dash-reports`](https://github.com/Dash-organisation/dash
 | Used by | `dash-sim2real/BalanceRL/model/stand_xshape.xml` (deployed plant) and the web UI twin (`dash01_homing_v8.xml`) |
 
 ## From Fusion to a usable model (summary)
+
+> **Install ACDC4Robot v1.1.1 from its GitHub release, not the App Store package**, which is an old version and
+> crashes: [`pipeline/README.md`](pipeline/README.md) §0.
 
 ```
 Fusion 360 (Hybrid, no timeline, flat, Revolute joints, loop closures removed)
@@ -72,15 +75,15 @@ design is only the Fusion file in `fusion/`.
 
 | Original folder | Went to | Note |
 | --- | --- | --- |
-| `Dash-01/CAD/Full_robot_cad/` | GitHub Release `legacy-cad` (zip) | **old versions**, see [`archive/legacy-cad/`](archive/legacy-cad/) |
-| `Dash-01/CAD/Export/` (STEP per part) | GitHub Release `legacy-cad` (zip) | **old versions** (v2 parts) |
+| `Dash-01/CAD/Full_robot_cad/` | not published | **old versions** |
+| `Dash-01/CAD/Export/` (STEP per part) | not published | **old versions** (v2 parts) |
 | Fusion Hub project `Dash-01` (export of 2026-11-24, local copy `Dash-01/Fusion_export_2026-11-24/`) | `fusion/` (same tree) | see [`fusion/README.md`](fusion/README.md) |
 | `Dash-01/MuJoCo/EXPORT_*` | `models/` (renamed) | see the name table |
 | `Dash-01/MuJoCo/loop_closure/` | `pipeline/close_loops.py`, `loops.json` | translated to English |
 | `Dash-01/MuJoCo/EXPORT_assembly-xshape/*.py` | `pipeline/checks/` | read the masses from the model instead of a hard-coded table |
 | `dash-sim2real` / `DASH-01_leo`: `prepare_cad_v2.py`, `audit_standing03_models.py` | `pipeline/apply_mass_properties.py` | one script, mapping in JSON |
 | `dash-sim2real/dash-01CAD/homing/dash01_homing_v8/tools/derive_init.py` | `pipeline/repose_init.py` | joints found by part name |
-| `Dash_2print/` | not kept | print files are regenerated from Fusion |
+| `Dash_2print/` | `print/` (spare parts only) | the other print files are regenerated from Fusion |
 
 ## License
 

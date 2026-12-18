@@ -14,7 +14,7 @@ Write code, docs and commit messages in English.
   `xshape-standing-f8`, `xshape-init-f8`). Name table and old names: `models/README.md`. Current design: `xshape-*-f8`.
 - `properties/` — `inerties_masses.pdf` (Fusion), `mass_properties.json` (its transcription), `body_mapping_*.json`.
 - `pipeline/` — `close_loops.py` → `apply_mass_properties.py` → `repose_init.py`, then `checks/`. Tests in `pipeline/tests/`.
-- `archive/legacy-cad/` — README only; the old SolidWorks/Inventor CAD is in the `legacy-cad` GitHub Release. Old versions, never a starting point.
+- `print/` — STL/3MF of the printed spare parts, with their Fusion design and print settings in `print/README.md`.
 - `CHANGELOG.md` — one entry per design / Fusion version.
 
 ## Rules
