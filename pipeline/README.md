@@ -181,7 +181,7 @@ python pipeline/apply_mass_properties.py <closed.xml> --mapping properties/body_
 ```
 
 Writes `<name>_mass.xml` and `<name>_mass_audit.json`. The CAD densities are wrong (printed parts
-are not solid, motors are not modelled), so the raw export weighs about 5.3 kg against 15.1 kg for
+are not solid, motors are not modelled), so the raw export weighs about 5.3 kg against about 14.4 kg for
 the real robot. The script rewrites each body's `<inertial>` from `properties/mass_properties.json`,
 according to the mapping:
 

@@ -24,7 +24,7 @@ Write code, docs and commit messages in English.
 - Raw ACDC4Robot exports (`EXPORT_assembly-v<N>.xml`) are kept as exported: do not edit them either.
 - Identify parts by what they are (thigh, cam, foot, …), **never by `Revolute-N`** (Fusion renumbers them). Feet
   carry no side in their name: the side comes from the body's y. The exporter's `thight` typo is expected.
-- The deployed training plant in `dash-sim2real` (`BalanceRL/model/build_three_standing.py` → `stand_xshape.xml`)
+- The xshape training plants in `dash-sim2real` (`BalanceRL/model/build_three_standing.py` → `stand_xshape*.xml`)
   reads these models. Any change to `models/xshape-*` or `properties/` changes training: say so in the commit
   message and the CHANGELOG, and tell the user to warn the training side (Léo-Paul).
 - New design or re-export: new model folder `<design>-<pose>-f<N>`, update `models/README.md` and `CHANGELOG.md`;

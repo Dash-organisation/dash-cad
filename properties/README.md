@@ -8,7 +8,8 @@
 | `body_mapping_xshape.json` | xshape export bodies → PDF parts: 9 unchanged parts `pdf`, 6 redesigned parts `scale_cad` |
 
 Totals: PDF 13.594 kg (v2) + 1 kg torso allowance = 14.594 kg; xshape 14.537 kg. The robot weighs
-15.14 kg: the remaining 0.6 kg is not located (cables, connectors, screws). The PDF masses **include
+about 14.4 kg (30 November 2026, low-precision scale, without ankle springs). The older value of 15.14 kg is the
+weight of the robot before the rebuild. The PDF masses **include
 the motors and the battery** in the hip and torso parts (confirmed 2026-10-14): never add them again.
 
 ## `mass_properties.json` format

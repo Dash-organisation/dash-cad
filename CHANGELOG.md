@@ -14,7 +14,7 @@ Newest first. Fusion version = version number of the Fusion document the export 
 - Fusion renumbered the thigh joints (Revolute-43 / 40). Motor axes and signs unchanged.
 - Models: [`models/xshape-standing-f8/`](models/xshape-standing-f8/), [`models/xshape-init-f8/`](models/xshape-init-f8/).
 - Masses: 9 parts from the v2 PDF, 6 redesigned parts estimated (`scale_cad`). 14.537 kg.
-- Used by the deployed standing plant `stand_xshape.xml` (STAND-03/04).
+- Used by the standing plant `stand_xshape.xml` (STAND-03/04), and by `stand_xshape_measured*.xml` for STAND-06 to STAND-08.
 
 ## v2, init pose, Fusion `EXPORT_assembly_homing` v7 (2026-10-27)
 
