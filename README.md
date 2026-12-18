@@ -26,12 +26,12 @@ reports and videos in [`dash-reports`](https://github.com/Dash-organisation/dash
 | | |
 | --- | --- |
 | Design | **xshape** (achilles relocated so it crosses the leg), Fusion file version 8, November 2026 |
-| Mass | 15.14 kg weighed; 14.54 kg in the model (Fusion properties + 1 kg allowance) |
+| Mass | about 14.4 kg weighed on 30 November 2026, without ankle springs (low-precision scale); 14.54 kg in the model (Fusion properties + 1 kg allowance) |
 | Actuated DOF | 6: per leg hip roll (AK60-39), cam and thigh (AKE90-8) |
 | Passive mechanism | per leg, two closed four-bar loops: knee (cam → pushrod → tibia) and ankle (thigh → achilles → foot) |
 | Model with real masses, standing | [`models/xshape-standing-f8/EXPORT_assembly-v8_closed_mass.xml`](models/xshape-standing-f8/) |
 | Model with real masses, init pose | [`models/xshape-init-f8/dash01_homing_v8_mass.xml`](models/xshape-init-f8/) |
-| Used by | `dash-sim2real/BalanceRL/model/stand_xshape.xml` (deployed plant) and the web UI twin (`dash01_homing_v8.xml`) |
+| Used by | the xshape standing plants in `dash-sim2real/BalanceRL/model/` (`stand_xshape.xml`, then `stand_xshape_measured*.xml` with the measured centre of mass, used for STAND-06 to STAND-08) and the web UI twin (`dash01_homing_v8.xml`) |
 
 ## From Fusion to a usable model (summary)
 

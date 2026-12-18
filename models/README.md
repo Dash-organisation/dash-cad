@@ -16,7 +16,7 @@ that cite them can still be followed.
 | [`v2-standing-f34/`](v2-standing-f34/) | `dash-01CAD-v2/EXPORT_assembly_closed` (`EXPORT_assembly-v34`) | v2 design, standing. First closed-loop export. | GAIT series (`RLframework/model/dash01_cad_v2_free.xml`) |
 | [`v2-standing-f36/`](v2-standing-f36/) | `MuJoCo/EXPORT_assembly_stable_closed` (`EXPORT_assembly-v36`) | v2 design, the "stable" standing pose | WALK-01 pose reference; `STAND_POSE_DEG` of the web UI (🏠 Home) |
 | [`v2-init-f7/`](v2-init-f7/) | `MuJoCo/EXPORT_assembly_homing-v7`, `dash-01CAD/homing/dash01_homing_v7` | v2 design in the init pose (separate Fusion file `EXPORT_assembly_homing`, v7) | reference init pose for `repose_init.py`; previous web twin |
-| [`xshape-standing-f8/`](xshape-standing-f8/) | `MuJoCo/EXPORT_assembly-xshape` (`EXPORT_assembly-v8`) | **current design**, standing | **`BalanceRL/model/stand_xshape.xml`, the deployed plant** |
+| [`xshape-standing-f8/`](xshape-standing-f8/) | `MuJoCo/EXPORT_assembly-xshape` (`EXPORT_assembly-v8`) | **current design**, standing | **the xshape standing plants, `BalanceRL/model/stand_xshape*.xml`** |
 | [`xshape-init-f8/`](xshape-init-f8/) | `dash-sim2real/dash-01CAD/homing/dash01_homing_v8` | current design re-posed to the init pose (derived, not an export) | web UI twin (`dash01_homing_v8.xml`) |
 
 ## Files in a folder

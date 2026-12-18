@@ -56,7 +56,7 @@ Export details:
 ## 2. What the export gets wrong (and how the pipeline handles it)
 
 - **Masses are wrong by up to 5×.** Densities come from the CAD materials: printed parts are not solid,
-  motors are not modelled. The raw export is ~5.3 kg; the robot is 15.1 kg. Never train on the raw
+  motors are not modelled. The raw export is ~5.3 kg; the robot is about 14.4 kg. Never train on the raw
   export: use the `_mass.xml` model ([`properties/README.md`](properties/README.md)).
 - **Joint `range`s are wrong.** They are Fusion's limits in Fusion's joint frames, not around qpos 0,
   and not left/right symmetric. Do not use them; in a closed loop they act as real stops in simulation.
