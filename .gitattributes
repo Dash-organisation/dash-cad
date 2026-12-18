@@ -3,5 +3,6 @@
 *.f3d binary
 *.stl binary
 *.3mf binary
+*.dxf -diff
 *.pdf binary
 *.step -diff linguist-generated=true
