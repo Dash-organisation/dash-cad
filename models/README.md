@@ -2,8 +2,9 @@
 
 One folder per **design × pose**, named `<design>-<pose>-f<Fusion file version>`:
 
-- **design**: `v2` = first articulated-foot design with the original achilles (October 2026);
-  `xshape` = achilles relocated so it crosses the leg (November 2026).
+- **design**: `v2` = first X-shape version, articulated foot, the achilles crosses the leg and ends at
+  the heel (October 2026); `xshape` = second X-shape version, the achilles ends at the middle of the
+  foot (November 2026).
 - **pose**: `standing` = exported standing (qpos 0 = standing); `init` = qpos 0 is the kneeling
   init pose where the motor zeros are captured.
 - **f<N>**: version number of the Fusion file the export came from (`EXPORT_assembly v34` → `f34`).
