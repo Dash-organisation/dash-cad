@@ -6,7 +6,8 @@ Newest first. Fusion version = version number of the Fusion document the export 
 
 - CAD: [`fusion/xshape/EXPORT_assembly_v8.f3z`](fusion/xshape/) (exported 2026-11-24).
 
-- **Achilles relocated**: it now crosses the leg. Pins on the thigh at (−24.5, ·, −290) mm in the thigh
+- **Achilles relocated**: it still crosses the leg, as in v2, but both ends moved. It now goes from
+  above the knee to the middle of the foot instead of the heel, so it works in compression. Pins on the thigh at (−24.5, ·, −290) mm in the thigh
   frame (v2: (0, ·, −415)); on the foot at (24, ·, −70) mm. Pin distance 512 → 492 mm.
 - New parts: thigh (`thight_*`), foot (`foot-v2_*`, new frame), achilles. Body, hips, cams, pushrods,
   tibias unchanged (identical geometry and frames). Knee pivot on the thigh unchanged (350.00 mm).
@@ -31,6 +32,8 @@ Newest first. Fusion version = version number of the Fusion document the export 
 ## v2, Fusion v34 (2026-10-12): first articulated-foot design
 
 - Rebuild of the robot in Fusion: articulated foot driven by an achilles loop (new), knee four-bar.
+  First X shape: the achilles crosses the leg and ends at the heel. The robot did not stand with it
+  (2026-10-28).
   First export with ACDC4Robot and first automatic loop closure (`close_loops.py`).
 - Mass properties PDF made for this version (2026-10-14): 13.594 kg + 1 kg allowance.
 - Model: [`models/v2-standing-f34/`](models/v2-standing-f34/). Used by the GAIT series.

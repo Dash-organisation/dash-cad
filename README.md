@@ -25,7 +25,7 @@ reports and videos in [`dash-reports`](https://github.com/Dash-organisation/dash
 
 | | |
 | --- | --- |
-| Design | **xshape** (achilles relocated so it crosses the leg), Fusion file version 8, November 2026 |
+| Design | **xshape**, second X-shape version: the achilles crosses the leg and ends at the middle of the foot (the first version, `v2`, ended at the heel and did not stand). Fusion file version 8, November 2026 |
 | Mass | about 14.4 kg weighed on 30 November 2026, without ankle springs (low-precision scale); 14.54 kg in the model (Fusion properties + 1 kg allowance) |
 | Actuated DOF | 6: per leg hip roll (AK60-39), cam and thigh (AKE90-8) |
 | Passive mechanism | per leg, two closed four-bar loops: knee (cam → pushrod → tibia) and ankle (thigh → achilles → foot) |
